@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "TestWave": {
+      "commandName": "Project",
+      "commandLineArgs": "Y:\\sound_test2.wav Y:\\sound_test.wav"
+    }
+  }
+}

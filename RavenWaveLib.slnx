@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RavenWaveLib/RavenWaveLib.csproj" />
+  <Project Path="TestWave/TestWave.csproj" />
+</Solution>
